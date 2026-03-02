@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Zooming Effect</title>
+    <style>
+        .box1{
+            height: 400px;          
+            width: 400px;
+            background-color: rgba(120, 125, 122, 0.462);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-left: 5%;
+            margin-top: 10%;
+            border-radius: 12px;
+            
+        }
+        .box1 img{
+            height: 250px;
+            width: 200px;
+            transition: all 0.5s ease;
+        }
+
+        .box2{
+            height: 400px;          
+            width: 400px;
+            background-color: rgba(120, 125, 122, 0.462);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-left: 5%;
+            margin-top: 10%;
+            border-radius: 12px;
+            
+        }
+        .box2 img{
+            height: 250px;
+            width: 200px;
+            transition: all 0.5s ease;
+        }
+
+        .box3{
+            height: 400px;          
+            width: 400px;
+            background-color: rgba(120, 125, 122, 0.462);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-left: 5%;
+            margin-top: 10%;
+            border-radius: 12px;
+            
+        }
+        .box3 img{
+            height: 250px;
+            width: 200px;
+            transition: all 0.5s ease;
+        }
+
+        .box4{
+            height: 400px;          
+            width: 400px;
+            background-color: rgba(120, 125, 122, 0.462);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-left: 5%;
+            margin-top: 10%;
+            margin-right: 5%;
+            border-radius: 12px;
+            
+        }
+        .box4 img{
+            height: 250px;
+            width: 200px;
+            transition: all 0.5s ease;
+        }
+        .box1:hover img, .box2:hover img, .box3:hover img, .box4:hover img{
+            transform: scale(1.5);
+            background-color:rgb(77, 146, 71);
+        }
+        .container{
+            display: flex;
+            justify-content: space-between;
+            text-align: center;
+            
+        }
+        header{
+            display: flex;
+            justify-content: center;
+        }   
+
+        header h1{
+            text-align: center;
+            margin-top: 5%;
+            background-color: rgb(42, 53, 209);
+            padding: 15px 20px;
+            display: inline-block;
+            border-radius: 10px;
+            color: white;
+            margin-top: 150px;
+        }
+        header h1:hover{
+            background-color: rgb(255, 0, 0);
+            color: rgb(23, 20, 20);
+            transition: all 0.5s ease;
+        }
+    </style>
+</head>
+<body>
+    <header>
+    <h1>Car Zooming Effect</h1>
+    </header>
+    <div class="container">
+    <div class="box1">
+        <img src="car1.jpg" alt="">
+    </div>
+    <div class="box2">
+        <img src="car2.jpg" alt="">
+    </div>
+    <div class="box3">
+        <img src="car3.jpg" alt="">
+    </div>
+    <div class="box4">
+        <img src="car4.jpg" alt="">
+    </div>
+    </div>
+    
+</body>
+</html>
